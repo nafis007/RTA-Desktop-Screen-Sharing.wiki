@@ -91,5 +91,11 @@ There are several overloaded write functions here, which are given below :
         }
 ````
 
+<br>
+
+# Running the project
+
+First we need to run the red5 server, then we just have to run the solution. After that; pasting the server URL in any browser or client-user-end text field and hitting enter or play button, we can see the server's screen.
+
 
 
