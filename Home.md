@@ -97,7 +97,11 @@ There are several overloaded write functions here, which are given below :
 
 # Running the project
 
-First we need to run the red5 server, then we just have to run the solution. After that; pasting the server URL in any browser or client-user-end text field and hitting enter or play button, we can see the server's screen.
+First, we need to manually run the red5 server. It is just running the batch file in the red5-server directory.
+
+Secondly, We have to run the solution of this project.
+
+After that; pasting the server URL in any browser or client-player-textfield, and hitting enter or play button, we can see the server's screen.
 
 
 
